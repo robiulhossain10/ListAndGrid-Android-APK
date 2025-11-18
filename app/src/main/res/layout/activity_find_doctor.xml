@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="#F4F7FE"
+    tools:context=".FindDoctorActivity">
+
+    <!-- Top Header -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:background="#4C6EF5"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Find Your Doctor"
+            android:textSize="24sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <!-- Search Bar -->
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_below="@id/tvTitle"
+            android:layout_marginTop="20dp"
+            android:padding="12dp"
+            android:background="@android:drawable/editbox_background_normal"
+            android:hint="Search doctor, specialty..."
+            android:drawableLeft="@android:drawable/ic_menu_search"
+            android:drawablePadding="8dp"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#000"
+            android:textColorHint="#555" />
+
+    </RelativeLayout>
+
+    <!-- Category Buttons -->
+    <LinearLayout
+        android:id="@+id/categories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:layout_margin="16dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:gravity="center"
+            android:background="@android:color/white"
+            android:elevation="4dp">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@android:drawable/ic_menu_info_details" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cardiology"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <Space
+            android:layout_width="8dp"
+            android:layout_height="match_parent"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:gravity="center"
+            android:background="@android:color/white"
+            android:elevation="4dp">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@android:drawable/ic_menu_my_calendar" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dentist"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Doctor List Card -->
+    <RelativeLayout
+        android:id="@+id/doctorCard"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_below="@id/categories"
+        android:layout_margin="16dp"
+        android:padding="12dp"
+        android:background="@android:color/white"
+        android:elevation="6dp">
+
+        <ImageView
+            android:id="@+id/docImage"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@android:drawable/sym_def_app_icon"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:background="#E8E8E8"
+            android:padding="6dp"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/docName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/docImage"
+            android:layout_marginLeft="16dp"
+            android:text="Dr. Amelia Watson"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/docSpecialty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/docName"
+            android:layout_toRightOf="@id/docImage"
+            android:layout_marginLeft="16dp"
+            android:text="Cardiologist"
+            android:textColor="#555" />
+
+        <TextView
+            android:id="@+id/docExp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/docSpecialty"
+            android:layout_toRightOf="@id/docImage"
+            android:layout_marginLeft="16dp"
+            android:text="7+ years experience"
+            android:textColor="#777" />
+
+    </RelativeLayout>
+
+</RelativeLayout>
